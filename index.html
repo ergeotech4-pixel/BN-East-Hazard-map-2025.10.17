@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Hazard map_East pit</title>
+  <style>
+
+    body { 
+      font-family: Arial, sans-serif; 
+      margin: 0;
+      display: flex;
+      justify-content: center;
+    }
+    .container { 
+      position: relative; 
+      display: inline-block; 
+    }
+    .hotspot {
+      position: absolute;
+      width: 60px; height: 20px;
+      background: transparent;
+      cursor: pointer;  
+    }
+    .popup {
+      position: absolute;
+      background: #fff;
+      border: 3px solid red;     /* Улаан хүрээ */
+      padding: 10px;
+      width: 1000px;       
+      box-shadow: 2px 2px 5px #aaa;
+      z-index: 10;
+      opacity: 0;                
+      pointer-events: none;      
+      transform: translateY(30px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .popup.show {
+      opacity: 1;
+      pointer-events: auto;      
+      transform: translateY(0); 
+    }
+    .popup h3 {
+      font-size: 20px;           
+      background: orange;        
+      padding: 5px;
+      margin: -10px -10px 10px -10px; 
+      color: #000;
+    }
+    .popup img { width: 100%; margin-top: 5px; }
+    .close {
+      color: black;
+      cursor: pointer;
+      float: right;
+      font-size: 48px;           
+      font-weight: bold;
+      }
+  </style>
+  <script>
+    function openPopup(id) {
+      document.getElementById(id).classList.add('show');
+    }
+    function closePopup(id) {
+      document.getElementById(id).classList.remove('show');
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <!-- Суурь зураг -->
+    <img src="PLAN.JPG" width="1000">
+
+    <!-- Аюултай бүс-8 -->
+    <div class="hotspot" style="left:625px; top:267px;" onclick="openPopup('Аюултай бүс-8')"></div>
+    <div id="Аюултай бүс-8" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('Аюултай бүс-8')">[x]</span>
+      <h3>Аюултай бүс-8</h3>
+      <p>
+       Уурхайн урд хананы 1560м-н түвшинд аюулгүйн тавцангийн ирмэгээс цууралт үүсэж, гулсалт явагдсан. Нуралт үүссэн хананы өндөр 20м, 1-2м суулт өгсөн бөгөөд 95м орчим урттай. Нуралт, цууралт нь хагарлын тогтворгүй бүс дэх G500 нүүрсний үеллийн дагуу явагдсан. Тухайн бүст тодорхойлсон аюултай бүсийн хүрээ рүү нэвтэрч ажиллахыг хориглоно. Хэрэв нэвтэрч ажиллах тохиолдолд заавал геотехникийн инженерийн зөвлөмж дор эрсдэлийн үнэлгээг хийсний дараа ажлыг эхлүүлэх. Аюултай бүсийн ойр орчимд тэсэлгээний ажил явагдах бол тэсэлгээний дараах үзлэг шалгалтыг нарийвчлан хийх.
+
+      <img src="Аюултай бүс-8.jpg" alt="Аюултай бүс-8 зураг">
+    </div>
+
+    <!-- Аюултай бүс-7 -->
+    <div class="hotspot" style="left:338px; top:529.4px;" onclick="openPopup('Аюултай бүс-7')"></div>
+    <div id="Аюултай бүс-7" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('Аюултай бүс-7')">[x]</span>
+      <h3>Аюултай бүс-7</h3>
+      <p>
+Уурхайн урд хананы аюулгүйн тавцангийн ирмэгээр үүссэн хагарал нь гадаргын усны урсцаар идэгдэж, 20м орчим урттай нуралт үүссэн. Уг хана нь 10м өндөртэй газрын гадаргуутай ойр. Тухайн хэсэгт геотехникийн инженер болон уурхайн мастерууд тогтмол хяналт тавьж ажиллах.
+      </p>
+      <img src="Аюултай бүс-7.jpg" alt="Аюултай бүс-7  зураг">
+    </div>
+
+    <!-- Аюултай бүс-6 -->
+    <div class="hotspot" style="left:497.1px; top:425.4px;" onclick="openPopup('Аюултай бүс-6')"></div>
+    <div id="Аюултай бүс-6" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('Аюултай бүс-6')">[x]</span>
+      <h3>Аюултай бүс-6</h3>
+      <p>
+     Уурхайн урд хэсгийн хажуу налуугийн суналын дагуух геологийн хагарлын бүсийн нөлөөтэй босоо үеллийн хавтгай дайрч буй хажуу налуугийн аюулгүйн тавцан дээр цууралт үүссэн. Үүссэн цууралт нь 150м орчим үргэлжилнэ. Мөн эрсдэлтэй хажуу налуугийн дээд ирмэгээр үүссэн цууралт нь тасралттай байдлаар 50м орчим үргэлжилнэ. Эрсдэлтэй хажуу налуугийн дээд ирмэгээр ажиглагдсан цууралт дээр геотехникийн мониторингийн багаж CM-22 байршуулсан. Тухайн эрсдэлтэй бүсийн доор ажиллахдаа JHA хийж ажиллах шаардлагатай.
+
+      </p>
+      <img src="Аюултай бүс-6.jpg" alt="Аюултай бүс-6 зураг">
+    </div>
+
+    <!-- Аюултай бүс-4 -->
+    <div class="hotspot" style="left:151.2px; top:519.3px;" onclick="openPopup('Аюултай бүс-4')"></div>
+    <div id="Аюултай бүс-4" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('Аюултай бүс-4')">[x]</span>
+      <h3>Аюултай бүс-4</h3>
+      <p>
+        Хажуу налуугийн нүүр болон ирмэг хэсэгт босоо хагарлын нөлөөгөөр H500 нүүрсний тааз дээр цууралт үүссэн. Хажуугийн өндөр 50м бөгөөд сул чулуу болон материал доош унах эрсдэлтэй. Хажуу налуугийн доод хэсэгт ажиллахдаа JHA эсвэл эрсдэлийн үнэлгээ хийж ажиллана.
+
+      </p>
+      <img src="Аюултай бүс-4.jpg" alt="Аюултай бүс-4 зураг">
+    </div>
+
+    <!-- Аюултай бүс-3 -->
+    <div class="hotspot" style="left:192.7px; top:622.1px;" onclick="openPopup('Аюултай бүс-3')"></div>
+    <div id="Аюултай бүс-3" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('Аюултай бүс-3')">[x]</span>
+      <h3>Аюултай бүс-3</h3>
+      <p>
+         Налуу зам 1-н зүүн хэсэг, 1560-н түвшинд босоо хагарлын нөлөөгөөр ирмэг дагуу цууралт үүссэн. Цууралт үүссэн хажуу хананы өндөр 60м бөгөөд сул чулуу болон материал доош унах эрсдэлтэй. Тухайн эрсдэлтэй бүсэд ойр олборлолтын ажил явагдах тохиолдолд JHA эсвэл эрсдэлийн үнэлгээ хийж ажиллана.
+
+      </p>
+      <img src="Аюултай бүс-3.jpg" alt="Аюултай бүс-3 зураг">
+    </div>
+
+    <!-- Аюултай бүс-2 -->
+    <div class="hotspot" style="left:265px; top:565.3px;" onclick="openPopup('Аюултай бүс-2')"></div>
+    <div id="Аюултай бүс-2" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('Аюултай бүс-2')">[x]</span>
+      <h3>Аюултай бүс-2</h3>
+      <p>
+      Хажуу налуугийн нүүр болон ирмэг хэсэгт босоо хагарлын нөлөөгөөр G400 нүүрсний тааз дээр цууралт үүссэн. Цууралт үүссэн хажуу хананы өндөр 44м бөгөөд сул чулуу болон материал доош унах эрсдэлтэй. Хажуу налуугийн доод хэсэгт ажиллахдаа аюулгүйн зай авч олборлолт, тээвэрлэлт хийх, хамгаалалтын хөмсгийг паспортын дагуу тавих.
+      </p>
+      <img src="Аюултай бүс-2.jpg" alt="Аюултай бүс-2 зураг">
+    </div>
+
+
+  </div>
+</body>
+</html>
